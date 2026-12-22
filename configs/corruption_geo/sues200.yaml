@@ -1,0 +1,31 @@
+# SUES-200 Corruption-Geo (paper: mCE-Geo D2S 0.46, dominates IBN-Net50-a baseline 1.00).
+# Eval-only protocol: load a clean-trained ckpt, apply 9 corruptions x sev 5 to drone.
+DATASET: "sues200"
+SUES_ROOT: "./data/sues200"
+OUTPUT_DIR: "./outputs"
+ALTITUDES: ["150", "200", "250", "300"]
+ALT_TO_IDX: {"150": 0, "200": 1, "250": 2, "300": 3}
+NUM_ALTITUDES: 4
+
+IMG_SIZE: 448
+N_PARTS: 12
+PART_DIM: 256
+EMBED_DIM: 768
+TEACHER_DIM: 768
+CLUSTER_TEMP: 0.07
+UNFREEZE_BLOCKS: 6
+
+EVAL_BATCH_SIZE: 64
+EVAL_NUM_WORKERS: 2
+USE_AMP: true
+SEED: 42
+
+BARY_STALK_DIM: 32
+BARY_FIXED_PT_ITERS: 1
+SINKHORN_EPS: 0.1
+SINKHORN_ITERS: 20
+ASSIGN_TEMP: 0.07
+SPECTRAL_KNN: 8
+SPECTRAL_DOWNSAMPLE: 4
+
+CORRUPTION_SEVERITY: 5

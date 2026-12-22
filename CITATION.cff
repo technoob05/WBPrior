@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Wasserstein-Barycenter Parts for Robust Visual Retrieval"
+type: software
+license: MIT
+authors:
+  - name: Dao Sy Duy Minh
+  - name: Tran Chi Nguyen
+  - name: Trung-Kiet Huynh
+  - name: Phu-Hoa Pham
+  - name: Phu Quy Nguyen Lam
+  - name: Long Tran-Thanh

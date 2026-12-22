@@ -1,0 +1,29 @@
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.venv/
+venv/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.pth
+*.pt
+*.ckpt
+# Dataset payloads and run artifacts stay ignored, but `wbprior/data` is source
+# code and must be present in a clean clone / sdist.
+/data/
+!/wbprior/data/
+!/wbprior/data/*.py
+runs/
+logs/
+wandb/
+.DS_Store
+
+.claude/
